@@ -3,13 +3,80 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="mystyle.css" />
+    <style>
+      h1 {
+        color: tomato;
+      }
+    </style>
     <title>Document</title>
   </head>
   <body>
-    <h1>CSS</h1>
+    <!--Inline CSS-->
+    <h1 style="text-align: center">CSS</h1>
     <p>
       <abbr title="Cascading Style Sheet">CSS</abbr> is the language we use to
       style a web page.
     </p>
+
+    <h2>CSS Syntax</h2>
+    <p>A CSS rule consists of a selector and a declaration block:</p>
+    <img
+      src="https://www.w3schools.com/css/img_selector.gif"
+      alt="CSS declaration block"
+    />
+
+    <h2>CSS Selectors</h2>
+    <p>
+      Selectors are used to "find" (or select) the HTML elements you want to
+      style.
+    </p>
+
+    <h2>CSS class Selector</h2>
+    <p>
+      The class selector selects HTML elements with a specific class attributes.
+    </p>
+    <p>
+      Only &lt;p> elements with class="center" will be red and center-aligned.
+    </p>
+    <pre>
+p.center {
+  text-align: center;
+  color: red;
+}</pre
+    >
+
+    <h2>CSS Universal Selector</h2>
+    <p>The universal selector (*) selects all HTML elements on the page.</p>
+    <pre>
+* {
+  text-align: center;
+  color: blue;
+}</pre
+    >
+
+    <h2>CSS Grouping Selector</h2>
+    <p>Group selectors to minimise code.</p>
+    <pre>
+h1, h2, p {
+  text-align: center;
+  color: red;
+}</pre
+    >
+
+    <h2>How to Add CSS</h2>
+    <ol>
+      <li>External CSS - link to an external .css file</li>
+      <li>Internal CSS - use the &lt;style> element in the head section.</li>
+      <li>Inlline CSS - use the style attribute on HTML elements.</li>
+    </ol>
+
+    <h2>Cascading order of Style Sheets</h2>
+    <p>Order of priority is:</p>
+    <ol>
+      <li>Inline style (inside an HTML element)</li>
+      <li>External and internal style sheets (in the head section)</li>
+      <li>Browser default</li>
+    </ol>
   </body>
 </html>
