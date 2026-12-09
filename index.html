@@ -91,5 +91,94 @@ p {
 a multi-line
 comment */
     </pre>
+
+    <h2>CSS background</h2>
+
+    <h3>background-color</h3>
+    <p>Set the background colour of an element.</p>
+    <pre>
+body {
+  background-color: lightblue;
+  opacity: 0.3; /*specifies opacity/transparency (valid values: 0.0-1.0); children inherit opacity*/
+}
+p {
+  background-color: rgba(0, 0, 255, 0.3);
+ /*children do NOT inherit opacity*/
+}</pre
+    >
+
+    <h3>background-image</h3>
+    <p>set the background image of an element.</p>
+    <pre>
+p {
+  background-image: url("paper.gif");
+}</pre
+    >
+
+    <h3>background-repeat</h3>
+    <p>repeat background image horizontally or vertically.</p>
+    <pre>
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: repeat-x; /*repeat image horizontally*/
+}</pre
+    >
+    <h4>background-repeat: no-repeat</h4>
+    <p>Show the background image only once.</p>
+    <pre>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+}</pre
+    >
+
+    <h3>background-position</h3>
+    <p>set the starting position of the backgroun image.</p>
+    <pre>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}</pre
+    >
+
+    <h3>backgrond-attachment</h3>
+    <p>
+      Specifies whether the background image should scroll or be fixed (will not
+      scroll with the rest of the page).
+    </p>
+    <pre>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed; /*image is fixed on the page*/
+}</pre
+    >
+    <p>Scroll with the rest of the page.</p>
+    <pre>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: scroll; /*scrolls with the rest of the page.*/
+}</pre
+    >
+    <h2>CSS Background shorthand</h2>
+    <p>Shorten the code and use the CSS background shorthand property.</p>
+    <pre>
+body {
+  background-color: #ffffff;
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}</pre
+    >
+    <p>to</p>
+    <pre>
+body {
+  background: #ffffff url("img_tree.png") no-repeat right top;
+}</pre
+    >
   </body>
 </html>
