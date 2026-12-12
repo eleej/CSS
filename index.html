@@ -188,5 +188,36 @@ p.border {
   border-radius: 5px;
 }</pre
     >
+    <h2>CSS Margin</h2>
+    <p>
+      Set margin property to auto to horizontally center the element within its
+      container.
+    </p>
+    <p>
+      The element will then take up the specified width, and the remaining space
+      will be split equally between the left and right margins.
+    </p>
+    <pre>
+div {
+  width: 300px;
+  margin: auto; /*split equally between left and righ margins*/
+  border: 1px solid blue;
+}
+    </pre>
+
+    <h3>CSS Margin Collapse</h3>
+    <p>
+      Top and bottom margin are sometimes collapsed into a single margin equal
+      to the largest of the two margins. Only happens with top and bottoms
+      margins.
+    </p>
+    <pre>
+h1 {
+  margin-bottom: 50px;
+}
+h2 {
+  margin-top: 20px;
+}</pre
+    >
   </body>
 </html>
